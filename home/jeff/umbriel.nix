@@ -7,10 +7,14 @@
     enable = true;
 
     settings = {
-      general.autostart = [
-        "noctalia"
-        "fcitx5 -d"
-      ];
+      general = {
+        autostart = [
+          "noctalia"
+          "fcitx5 -d"
+        ];
+
+        show_cheatsheet = false;
+      };
 
       output = {
         "eDP-1" = {
@@ -84,9 +88,9 @@
         position = "left";
 
         height = 4;
-        tab_gap = 3;
-        gap = 4;
-        corner_radius = 2;
+        tab_gap = 2;
+        gap = 2;
+        corner_radius = 0;
 
         visible = true;
         hide_when_single = false;
@@ -97,7 +101,7 @@
         "Mod+Shift+Slash" = { action = "cheatsheet-toggle"; repeat = false; };
         "Mod+A" = "spawn noctalia msg panel-toggle launcher";
         "Mod+Return" = { action = "spawn foot"; repeat = false; };
-        "Mod+S" = { action = "spawn nautilus"; repeat = false; };
+        "Mod+S" = { action = "spawn luciole"; repeat = false; };
         "Mod+Alt+L" = { action = "spawn noctalia msg session lock"; repeat = false; }; # Lock Screen
         "Mod+Alt+B" = { action = "spawn noctalia msg bar-toggle"; repeat = false; }; # Toggle Noctalia Bar
         "Mod+Q" = "window-close";

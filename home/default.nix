@@ -29,6 +29,7 @@
     chromium
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
     inputs.nixpkgs-unstable.legacyPackages.${pkgs.stdenv.hostPlatform.system}.noctalia
+    inputs.nixpkgs-unstable.legacyPackages.${pkgs.stdenv.hostPlatform.system}.herdr
     # inputs.nixpkgs-unstable.legacyPackages.${pkgs.stdenv.hostPlatform.system}.clash-verge-rev
 
     obsidian
@@ -42,6 +43,7 @@
     # libnotify # Nemo 的文件操作（复制、移动）需要一个通知服务来显示进度条。
     # nautilus
     # adwaita-icon-theme
+    zenity # Tool to display dialogs from the commandline and shell scripts
 
     # lsp
     tree-sitter
@@ -117,13 +119,6 @@
   #   # group = "networkmanager";
   # };
   
-  programs.ssh = {
-    enable = true;
-    enableDefaultConfig = false;
-    settings."*" = {
-    };
-  };
-
   gtk = {
     enable = true;
     iconTheme = {

@@ -9,6 +9,7 @@
     ./luciole.nix
     ./starship.nix
     ./helix.nix
+    ./ssh.nix
   ];
 
   home.username = "jeff";

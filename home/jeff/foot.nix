@@ -15,7 +15,7 @@
       };
 
       cursor = {
-        style = "block";
+        style = "underline";
         blink = "yes";
       };
 

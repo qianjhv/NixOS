@@ -3,6 +3,7 @@
 {
   imports = [
     ./core.nix
+    ./keyboard.nix
     ./noctalia-greeter.nix
     ./fonts.nix
     ./umbriel.nix
