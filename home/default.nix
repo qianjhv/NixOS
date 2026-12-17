@@ -25,14 +25,17 @@
     zed-editor
     vscode
     # sublime4-dev
+    # zeal
 
     chromium
-    inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
     inputs.nixpkgs-unstable.legacyPackages.${pkgs.stdenv.hostPlatform.system}.noctalia
+    inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
+    inputs.zorite.packages.${pkgs.stdenv.hostPlatform.system}.default
     inputs.nixpkgs-unstable.legacyPackages.${pkgs.stdenv.hostPlatform.system}.herdr
     # inputs.nixpkgs-unstable.legacyPackages.${pkgs.stdenv.hostPlatform.system}.clash-verge-rev
 
     obsidian
+    logseq_2
     telegram-desktop
     gimp
     kdePackages.gwenview

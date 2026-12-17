@@ -38,6 +38,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    zorite = {
+      url = "github:packetThrower/zorite";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
+
     # nixos-hardware.url = "github:NixOS/nixos-hardware/master";
   };
 

@@ -96,6 +96,13 @@
         hide_when_single = false;
       };
 
+      window_rule = [
+        {
+          match.app_id = "^[Ll]ogseq";
+          title_bar_buttons = [ ];   # 不显示任何按钮，标题栏还在
+        }
+      ];
+
       keybinds = {
         # Applications and session
         "Mod+Shift+Slash" = { action = "cheatsheet-toggle"; repeat = false; };

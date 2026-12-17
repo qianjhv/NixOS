@@ -22,6 +22,10 @@
     nerd-fonts.iosevka
     vista-fonts
     nerd-fonts.monaspace
+
+    # 
+    dejavu_fonts
+    liberation_ttf
   ];
 
   fonts.fontconfig = {
